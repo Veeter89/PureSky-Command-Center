@@ -29,6 +29,7 @@ h1 { margin:0; font-size:27px; letter-spacing:2px; line-height:1; }
 .job-row .desc strong { color:#fff; font-size:10.2px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
 .job-row .desc span { color:#9fd6ff; font-size:8.9px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
 .job-row .small { color:#c8ddeb; font-size:9.4px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.job-row .po { color:#e6f5ff; font-size:12px; font-weight:700; }
 .status-waiting { border-left-color:var(--yellow); }
 .status-in-progress { border-left-color:var(--green); }
 .status-scheduled { border-left-color:var(--blue); }
