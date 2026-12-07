@@ -262,9 +262,10 @@ const visibleJobs = jobs
 
   jobRows.innerHTML = visibleJobs.map(j => `
     <div class="job-row ${statusClass(j.status)} ${priorityClass(j.priority)}">
+      <div class="small po" title="${safe(j.po)}">${safe(j.po)}</div>
       <div class="customer"><span>${safe(j.customer)}</span></div>
       <div class="priority-cell">${priorityBadge(j.priority)}</div>
-      <div class="desc"><strong>${safe(j.project)}</strong><span>${[j.po && `PO #${safe(j.po)}`, safe(j.notes)].filter(Boolean).join(" · ")}</span></div>
+      <div class="desc"><strong>${safe(j.project)}</strong><span>${safe(j.notes)}</span></div>
       <div class="small"><span class="status-pill ${statusClass(j.status)}">${safe(j.status || "Open")}</span></div>
       <div class="small">${safe(j.waitingOn)}</div>
       <div class="small">${safe(j.next)}</div>
